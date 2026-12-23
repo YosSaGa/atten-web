@@ -53,9 +53,6 @@ Cirrus EMS Web brings the full employee experience to desktop browsers and iPhon
 
 This repository holds the compiled, deploy-ready static Web bundle (`build/web`) together with [`vercel.json`](vercel.json). Source code is developed in the Flutter app repository and exported here for Vercel deployment.
 
-- **Backend API:** `https://api.cirrusgroupworkspace.com/api/v1/ems`
-- **CORS:** The backend must allow the deployed Vercel origin (`https://atten-web-umber.vercel.app`)
-
 ## Deployment guide
 
 ### Local preview
