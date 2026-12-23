@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/Responsive-PC_%2F_Mobile-0F766E?style=flat-square" alt="Responsive PC and Mobile" />
     <img src="https://img.shields.io/badge/Language-EN_%2F_TH_%2F_MS-0F766E?style=flat-square" alt="English, Thai and Bahasa Melayu" />
   </p>
-  <p><a href="#the-web-app">The web app</a> &nbsp;·&nbsp; <a href="#from-visit-to-sign-in">Getting started</a> &nbsp;·&nbsp; <a href="#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="#deployment-guide">Deployment guide</a></p>
+  <p><a href="#the-web-app">The web app</a> &nbsp;·&nbsp; <a href="#from-visit-to-sign-in">Getting started</a> &nbsp;·&nbsp; <a href="#how-it-works">How it works</a> &nbsp;·&nbsp; <a href="#project-guide">Project guide</a></p>
 </div>
 
 ---
@@ -53,26 +53,7 @@ Cirrus EMS Web brings the full employee experience to desktop browsers and iPhon
 
 This repository holds the compiled, deploy-ready static Web bundle (`build/web`) together with [`vercel.json`](vercel.json). Source code is developed in the Flutter app repository and exported here for Vercel deployment.
 
-## Deployment guide
-
-### Local preview
-
-```powershell
-npx serve .
-# or
-python -m http.server 8080
-```
-
-Open `http://localhost:8080` in your browser.
-
-### Updating the build
-
-1. From the Flutter app repo, compile with `flutter build web --release --wasm`.
-2. Sync `build/web` into this repository while preserving `.git`, `docs/`, `README.md`, and `vercel.json`.
-3. Commit and push to `origin` (`YosSaGa/atten-web`) and `organization` (`Cirrusmarinegroup/atten-web`).
-4. Deploy to Vercel production (`https://atten-web-umber.vercel.app/`).
-
-### Project links
+## Project guide
 
 | Resource | Purpose |
 | --- | --- |
