@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 280" role="img" aria-labelledby="title desc">
+  <title id="title">Cirrus EMS Web — From visit to sign-in</title>
+  <desc id="desc">Four steps to start using Cirrus EMS Web and iOS PWA: open the web URL, add to Home Screen on iPhone, allow camera and GPS, and sign in.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071923"/><stop offset="1" stop-color="#103645"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#a6e9df" stroke-opacity=".05"/></pattern>
+  </defs>
+  <rect width="1440" height="280" rx="20" fill="url(#bg)"/>
+  <rect width="1440" height="280" rx="20" fill="url(#grid)"/>
+
+  <!-- Step 1 -->
+  <rect x="48" y="48" width="296" height="184" rx="16" fill="#0f2d3c" stroke="#32d5c0" stroke-opacity=".32"/>
+  <rect x="72" y="72" width="42" height="24" rx="12" fill="#32d5c0"/>
+  <text x="93" y="88" text-anchor="middle" fill="#07222c" font-family="Arial,sans-serif" font-size="12" font-weight="800">01</text>
+  <text x="72" y="132" fill="#f3ffff" font-family="Arial,sans-serif" font-size="20" font-weight="800">Open the web app</text>
+  <text x="72" y="164" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">Visit atten-web-umber.vercel.app</text>
+  <text x="72" y="186" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">in Safari, Chrome, or Edge.</text>
+
+  <!-- Arrow 1 -->
+  <path d="M352 140H392M382 132l10 8-10 8" fill="none" stroke="#32d5c0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <rect x="400" y="48" width="296" height="184" rx="16" fill="#0f2d3c" stroke="#32d5c0" stroke-opacity=".32"/>
+  <rect x="424" y="72" width="42" height="24" rx="12" fill="#32d5c0"/>
+  <text x="445" y="88" text-anchor="middle" fill="#07222c" font-family="Arial,sans-serif" font-size="12" font-weight="800">02</text>
+  <text x="424" y="132" fill="#f3ffff" font-family="Arial,sans-serif" font-size="20" font-weight="800">Add to Home Screen</text>
+  <text x="424" y="164" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">On iPhone Safari tap Share →</text>
+  <text x="424" y="186" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">Add to Home Screen for PWA mode.</text>
+
+  <!-- Arrow 2 -->
+  <path d="M704 140H744M734 132l10 8-10 8" fill="none" stroke="#32d5c0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <rect x="752" y="48" width="296" height="184" rx="16" fill="#0f2d3c" stroke="#32d5c0" stroke-opacity=".32"/>
+  <rect x="776" y="72" width="42" height="24" rx="12" fill="#32d5c0"/>
+  <text x="797" y="88" text-anchor="middle" fill="#07222c" font-family="Arial,sans-serif" font-size="12" font-weight="800">03</text>
+  <text x="776" y="132" fill="#f3ffff" font-family="Arial,sans-serif" font-size="20" font-weight="800">Allow camera &amp; GPS</text>
+  <text x="776" y="164" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">Grant browser permissions for</text>
+  <text x="776" y="186" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">attendance photos and location.</text>
+
+  <!-- Arrow 3 -->
+  <path d="M1056 140H1096M1086 132l10 8-10 8" fill="none" stroke="#32d5c0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <rect x="1104" y="48" width="288" height="184" rx="16" fill="#133d4b" stroke="#78f4dc" stroke-opacity=".55"/>
+  <rect x="1128" y="72" width="42" height="24" rx="12" fill="#78f4dc"/>
+  <text x="1149" y="88" text-anchor="middle" fill="#07222c" font-family="Arial,sans-serif" font-size="12" font-weight="800">04</text>
+  <text x="1128" y="132" fill="#f3ffff" font-family="Arial,sans-serif" font-size="20" font-weight="800">Sign in &amp; work</text>
+  <text x="1128" y="164" fill="#c7e2e4" font-family="Arial,sans-serif" font-size="15">Log in with your company account</text>
+  <text x="1128" y="186" fill="#c7e2e4" font-family="Arial,sans-serif" font-size="15">on desktop or mobile seamlessly.</text>
+</svg>

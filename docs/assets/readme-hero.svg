@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 540" role="img" aria-labelledby="title desc">
+  <title id="title">Cirrus EMS — Web App &amp; iOS PWA</title>
+  <desc id="desc">A navy and teal banner showing the Cirrus EMS Web app on a desktop browser alongside an iPhone PWA interface.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061721"/><stop offset="1" stop-color="#123d4b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#32d5c0" stop-opacity=".28"/><stop offset="1" stop-color="#32d5c0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#78f4dc"/><stop offset="1" stop-color="#12aa9b"/></linearGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#a6e9df" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1440" height="540" rx="24" fill="url(#bg)"/>
+  <rect width="1440" height="540" rx="24" fill="url(#grid)"/>
+  <circle cx="1090" cy="265" r="350" fill="url(#glow)"/>
+
+  <!-- Left copy -->
+  <text x="72" y="76" fill="#7df4df" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">CIRRUS MARINE GROUP   /   EMPLOYEE OPERATIONS</text>
+  <path d="M72 99H660" stroke="#a9eee4" stroke-opacity=".25"/>
+  <text x="69" y="206" fill="#f4ffff" font-family="Arial,sans-serif" font-size="94" font-weight="800" letter-spacing="-4">CIRRUS EMS</text>
+  <text x="75" y="253" fill="#32d5c0" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="3">WEB APP &amp; iOS PWA</text>
+  <text x="75" y="324" fill="#c6dadc" font-family="Arial,sans-serif" font-size="25">One workspace across desktop and iPhone.</text>
+  <text x="75" y="362" fill="#9fbac0" font-family="Arial,sans-serif" font-size="21">Open in browser. Add to Home Screen. Get to work.</text>
+
+  <rect x="74" y="411" width="194" height="46" rx="23" fill="#32d5c0"/>
+  <text x="171" y="440" text-anchor="middle" fill="#092a34" font-family="Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="1">LAUNCH WEB APP  ↗</text>
+  <text x="292" y="440" fill="#a9c7cc" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">PC DESKTOP  /  iOS SAFARI  /  EN · TH · MS</text>
+
+  <text x="75" y="508" fill="#739ca3" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">ATTENDANCE    /    FIELD WORK    /    REPORTS    /    LEAVE</text>
+
+  <!-- Right rings -->
+  <circle cx="1095" cy="270" r="214" fill="none" stroke="#52e3cd" stroke-opacity=".24" stroke-dasharray="5 9"/>
+  <circle cx="1095" cy="270" r="172" fill="none" stroke="#52e3cd" stroke-opacity=".12"/>
+
+  <!-- Desktop browser mockup -->
+  <rect x="815" y="106" width="445" height="292" rx="18" fill="#081e2a" stroke="#9de6de" stroke-opacity=".42" stroke-width="2"/>
+  <rect x="823" y="114" width="429" height="276" rx="12" fill="#eef6f6"/>
+  <!-- Browser bar -->
+  <rect x="823" y="114" width="429" height="28" rx="12" fill="#0f2d3c"/>
+  <rect x="823" y="130" width="429" height="12" fill="#0f2d3c"/>
+  <circle cx="841" cy="128" r="4" fill="#ff6b6b" fill-opacity=".85"/>
+  <circle cx="855" cy="128" r="4" fill="#f7c948" fill-opacity=".85"/>
+  <circle cx="869" cy="128" r="4" fill="#32d5c0" fill-opacity=".9"/>
+  <rect x="890" y="121" width="210" height="14" rx="7" fill="#183f52"/>
+  <text x="900" y="131" fill="#9bc2c7" font-family="Arial,sans-serif" font-size="7.5">atten-web-umber.vercel.app</text>
+  <!-- Sidebar -->
+  <rect x="823" y="142" width="84" height="248" fill="#102d40"/>
+  <circle cx="842" cy="164" r="9" fill="#32d5c0" fill-opacity=".9"/>
+  <rect x="857" y="159" width="38" height="5" rx="2.5" fill="#e6fbf8"/>
+  <rect x="857" y="167" width="26" height="3.5" rx="1.75" fill="#7aa6ad"/>
+  <rect x="831" y="188" width="68" height="24" rx="7" fill="#32d5c0"/>
+  <rect x="841" y="197" width="44" height="6" rx="3" fill="#0d313f"/>
+  <rect x="841" y="227" width="40" height="5" rx="2.5" fill="#6f9aa2"/>
+  <rect x="841" y="251" width="46" height="5" rx="2.5" fill="#6f9aa2"/>
+  <rect x="841" y="275" width="36" height="5" rx="2.5" fill="#6f9aa2"/>
+  <!-- Desktop content cards -->
+  <rect x="920" y="156" width="136" height="162" rx="12" fill="#fff" stroke="#d5e4e6"/>
+  <rect x="920" y="156" width="136" height="62" rx="12" fill="#103344"/>
+  <rect x="920" y="206" width="136" height="12" fill="#103344"/>
+  <text x="932" y="177" fill="#a8c9cc" font-family="Arial,sans-serif" font-size="7" letter-spacing="1">GOOD MORNING</text>
+  <text x="932" y="203" fill="#f4ffff" font-family="Arial,sans-serif" font-size="22" font-weight="700">09:10</text>
+  <circle cx="988" cy="264" r="24" fill="url(#accent)"/>
+  <path d="M979 264l6 6 12-14" fill="none" stroke="#0c3941" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1068" y="156" width="170" height="68" rx="12" fill="#fff" stroke="#d5e4e6"/>
+  <circle cx="1095" cy="184" r="8" fill="#32d5c0"/>
+  <rect x="1107" y="182" width="32" height="3" fill="#32d5c0"/>
+  <circle cx="1147" cy="184" r="8" fill="#dceaea"/>
+  <rect x="1159" y="182" width="32" height="3" fill="#dceaea"/>
+  <circle cx="1199" cy="184" r="8" fill="#dceaea"/>
+  <rect x="1085" y="203" width="120" height="6" rx="3" fill="#d7e6e7"/>
+  <rect x="1068" y="236" width="170" height="82" rx="12" fill="#fff" stroke="#d5e4e6"/>
+  <rect x="1084" y="253" width="68" height="7" rx="3.5" fill="#1a4052"/>
+  <rect x="1084" y="270" width="132" height="6" rx="3" fill="#cbdfe0"/>
+  <rect x="1084" y="286" width="94" height="6" rx="3" fill="#dceaea"/>
+
+  <!-- Overlapping iPhone PWA card -->
+  <rect x="1198" y="176" width="142" height="278" rx="26" fill="#061b26" stroke="#9de6de" stroke-opacity=".62" stroke-width="2.5"/>
+  <rect x="1206" y="184" width="126" height="262" rx="19" fill="#edf7f6"/>
+  <rect x="1244" y="191" width="50" height="9" rx="4.5" fill="#061b26"/>
+  <rect x="1215" y="210" width="108" height="114" rx="11" fill="#103344"/>
+  <text x="1225" y="229" fill="#a8c9cc" font-family="Arial,sans-serif" font-size="6.8" letter-spacing="1">iOS PWA · TODAY</text>
+  <text x="1225" y="254" fill="#f4ffff" font-family="Arial,sans-serif" font-size="21" font-weight="700">09:10</text>
+  <circle cx="1269" cy="288" r="22" fill="url(#accent)"/>
+  <path d="M1261 288l5 5 11-12" fill="none" stroke="#0c3941" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1215" y="334" width="108" height="72" rx="9" fill="#fff"/>
+  <circle cx="1228" cy="353" r="4" fill="#32d5c0"/><rect x="1238" y="350" width="66" height="6" rx="3" fill="#cbdfe0"/>
+  <circle cx="1228" cy="371" r="4" fill="#dceaea"/><rect x="1238" y="368" width="52" height="6" rx="3" fill="#dceaea"/>
+  <circle cx="1228" cy="389" r="4" fill="#dceaea"/><rect x="1238" y="386" width="60" height="6" rx="3" fill="#dceaea"/>
+  <rect x="1223" y="416" width="92" height="22" rx="11" fill="#102d40"/>
+
+  <!-- Floating pills -->
+  <rect x="780" y="334" width="132" height="42" rx="10" fill="#173f4a" stroke="#87e8db" stroke-opacity=".42"/>
+  <circle cx="799" cy="355" r="5" fill="#32d5c0"/>
+  <text x="812" y="360" fill="#e4f8f5" font-family="Arial,sans-serif" font-size="11.5" font-weight="700">PHOTO + GPS</text>
+
+  <rect x="1215" y="102" width="146" height="42" rx="10" fill="#173f4a" stroke="#87e8db" stroke-opacity=".42"/>
+  <circle cx="1234" cy="123" r="5" fill="#32d5c0"/>
+  <text x="1247" y="128" fill="#e4f8f5" font-family="Arial,sans-serif" font-size="11.5" font-weight="700">WASM · iOS PWA</text>
+</svg>

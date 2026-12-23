@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 300" role="img" aria-labelledby="title desc">
+  <title id="title">Cirrus EMS Web — Architecture</title>
+  <desc id="desc">Flutter Web compiled to WebAssembly is hosted on Vercel Edge with SPA rewrites and connects over HTTPS with CORS to the Cirrus EMS backend API.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071923"/><stop offset="1" stop-color="#103645"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#a6e9df" stroke-opacity=".05"/></pattern>
+  </defs>
+  <rect width="1440" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1440" height="300" rx="20" fill="url(#grid)"/>
+
+  <!-- Node 1: Client -->
+  <rect x="64" y="58" width="380" height="184" rx="18" fill="#0f2d3c" stroke="#32d5c0" stroke-opacity=".42"/>
+  <text x="92" y="96" fill="#32d5c0" font-family="Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="2">CLIENT · FLUTTER WEB</text>
+  <text x="92" y="132" fill="#f3ffff" font-family="Arial,sans-serif" font-size="24" font-weight="800">WASM + CanvasKit</text>
+  <text x="92" y="166" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">• Desktop sidebar (≥ 1160px) &amp; rail</text>
+  <text x="92" y="191" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">• Mobile bottom nav &amp; iOS Safari PWA</text>
+  <text x="92" y="216" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">• Native HTML file input overlay</text>
+
+  <!-- Arrow 1 -->
+  <path d="M456 150H520M508 140l12 10-12 10" fill="none" stroke="#32d5c0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="488" y="132" text-anchor="middle" fill="#8ec2c6" font-family="Arial,sans-serif" font-size="11" font-weight="700">HTTPS</text>
+
+  <!-- Node 2: Vercel -->
+  <rect x="530" y="58" width="380" height="184" rx="18" fill="#113445" stroke="#78f4dc" stroke-opacity=".45"/>
+  <text x="558" y="96" fill="#78f4dc" font-family="Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="2">HOSTING · VERCEL EDGE</text>
+  <text x="558" y="132" fill="#f3ffff" font-family="Arial,sans-serif" font-size="24" font-weight="800">Static SPA Delivery</text>
+  <text x="558" y="166" fill="#b4d2d6" font-family="Arial,sans-serif" font-size="15">• SPA rewrites to /index.html</text>
+  <text x="558" y="191" fill="#b4d2d6" font-family="Arial,sans-serif" font-size="15">• no-cache bootstrap &amp; manifest.json</text>
+  <text x="558" y="216" fill="#b4d2d6" font-family="Arial,sans-serif" font-size="15">• 1y immutable cache for assets/</text>
+
+  <!-- Arrow 2 -->
+  <path d="M922 150H986M974 140l12 10-12 10" fill="none" stroke="#32d5c0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="954" y="132" text-anchor="middle" fill="#8ec2c6" font-family="Arial,sans-serif" font-size="11" font-weight="700">CORS API</text>
+
+  <!-- Node 3: Backend -->
+  <rect x="996" y="58" width="380" height="184" rx="18" fill="#0f2d3c" stroke="#32d5c0" stroke-opacity=".42"/>
+  <text x="1024" y="96" fill="#32d5c0" font-family="Arial,sans-serif" font-size="12" font-weight="800" letter-spacing="2">BACKEND · EMS API</text>
+  <text x="1024" y="132" fill="#f3ffff" font-family="Arial,sans-serif" font-size="24" font-weight="800">Cirrus Workspace</text>
+  <text x="1024" y="166" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="14.5">api.cirrusgroupworkspace.com</text>
+  <text x="1024" y="191" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">• /api/v1/ems REST endpoints</text>
+  <text x="1024" y="216" fill="#a8c7cc" font-family="Arial,sans-serif" font-size="15">• Attendance, jobs, reports &amp; leave</text>
+</svg>
