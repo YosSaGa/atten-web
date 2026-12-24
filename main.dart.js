@@ -71413,7 +71413,7 @@ n=A.J(24)
 m=A.aK(A.c(p).db,1)
 p=A.c(p).e.E(0.14)
 l=A.J(12)
-n=A.b([A.a_(g,A.a3(A.b([A.a_(g,A.ag(B.CV,A.c(f.a).e,g,g,g,22),B.x,g,g,new A.U(p,g,g,l,g,g,B.I),g,g,g,g,B.dh,g,g,g),B.eo,A.af(A.Z(A.b([A.i(A.e("Current Version","\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e0a\u0e31\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e2d\u0e22\u0e39\u0e48","Versi Semasa"),g,g,g,g,g,A.B(g,g,A.c(f.a).dx,g,g,g,g,g,g,g,g,12,g,g,B.aJ,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),B.b0,A.i("Cirrus EMS \xb7 v1.0.0 (Build 2013)",g,g,g,g,g,A.B(g,g,A.c(f.a).d,g,g,g,g,g,g,g,g,15,g,g,B.S,g,g,!0,g,g,g,g,g,g,g,g),g,g,g)],q),B.U,g,B.r,B.t,0,B.B),1)],q),B.z,g,B.r,B.t,0),B.x,g,g,new A.U(o.c,g,m,n,g,g,B.I),g,g,g,g,B.bv,g,g,g),B.aF],q)
+n=A.b([A.a_(g,A.a3(A.b([A.a_(g,A.ag(B.CV,A.c(f.a).e,g,g,g,22),B.x,g,g,new A.U(p,g,g,l,g,g,B.I),g,g,g,g,B.dh,g,g,g),B.eo,A.af(A.Z(A.b([A.i(A.e("Current Version","\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e0a\u0e31\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e2d\u0e22\u0e39\u0e48","Versi Semasa"),g,g,g,g,g,A.B(g,g,A.c(f.a).dx,g,g,g,g,g,g,g,g,12,g,g,B.aJ,g,g,!0,g,g,g,g,g,g,g,g),g,g,g),B.b0,A.i("Cirrus EMS \xb7 v1.0.0 (Build 2014)",g,g,g,g,g,A.B(g,g,A.c(f.a).d,g,g,g,g,g,g,g,g,15,g,g,B.S,g,g,!0,g,g,g,g,g,g,g,g),g,g,g)],q),B.U,g,B.r,B.t,0,B.B),1)],q),B.z,g,B.r,B.t,0),B.x,g,g,new A.U(o.c,g,m,n,g,g,B.I),g,g,g,g,B.bv,g,g,g),B.aF],q)
 if(h.d)n.push(new A.ah(B.a4A,A.cf(A.iS(g,A.c(f.a).e,g,g,g,g,g,g,g,g),g,g),g))
 else{p=h.e
 if(p!=null){o=f.a
@@ -78262,7 +78262,7 @@ o=A.e("Check for Updates","\u0e15\u0e23\u0e27\u0e08\u0e2a\u0e2d\u0e1a\u0e2d\u0e3
 o=p.a9P(B.Df,new A.baL(a8),A.e("Download latest version from portal","\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e0a\u0e31\u0e19\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14\u0e08\u0e32\u0e01\u0e1e\u0e2d\u0e23\u0e4c\u0e17\u0e31\u0e25","Muat turun versi terkini dari portal"),o)
 n=A.fZ(A.c(a3.a).db,a2,1,a2,a2)
 l=A.e("What's New","\u0e1b\u0e23\u0e30\u0e27\u0e31\u0e15\u0e34\u0e01\u0e32\u0e23\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15","Log Perubahan")
-a1.push(A.cT(p.Cq(A.b([new A.iz(a4,B.blE),a6,new A.iz(o,B.bli),n,new A.iz(p.nB(B.CV,new A.baM(a8),A.e("View app changelog & recent updates","\u0e14\u0e39\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e41\u0e1b\u0e25\u0e07\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14","Lihat log perubahan & kemas kini terkini"),l,A.ag(B.cb,A.c(a3.a).dx,a2,a2,a2,22)),B.bkM),A.fZ(A.c(a3.a).db,a2,1,a2,a2),p.a9P(B.hV,p.gaOw(),A.e("Version 1.0.1 (Build 2013)","\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e0a\u0e31\u0e19 1.0.1 (Build 2013)","Versi 1.0.1 (Build 2013)"),"Cirrus EMS")],m)),B.T,B.b_,1,18))
+a1.push(A.cT(p.Cq(A.b([new A.iz(a4,B.blE),a6,new A.iz(o,B.bli),n,new A.iz(p.nB(B.CV,new A.baM(a8),A.e("View app changelog & recent updates","\u0e14\u0e39\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e41\u0e1b\u0e25\u0e07\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14","Lihat log perubahan & kemas kini terkini"),l,A.ag(B.cb,A.c(a3.a).dx,a2,a2,a2,22)),B.bkM),A.fZ(A.c(a3.a).db,a2,1,a2,a2),p.a9P(B.hV,p.gaOw(),A.e("Version 1.0.1 (Build 2014)","\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e0a\u0e31\u0e19 1.0.1 (Build 2014)","Versi 1.0.1 (Build 2014)"),"Cirrus EMS")],m)),B.T,B.b_,1,18))
 return A.e1(s,a5.b,A.d4(!0,A.cf(A.e3(new A.cF(new A.an(0,q,0,1/0),A.Z(a1,B.a3,a2,B.r,B.t,0,B.B),a2),a2,B.a8,new A.a0(16,16,16,r),a2,a2,B.aA),a2,a2),a2,B.ah,!0),a2,a2,!1,a2)},
 $S:60}
 A.baC.prototype={
@@ -79573,7 +79573,7 @@ J.cj(s,A.iG(a3,B.b5,!1,a3,!0,B.a0,a3,A.jg(),a9,a3,a3,a3,a3,a3,2,B.aaf,B.a8,!0,a3
 J.cj(s,B.aF)
 if(!a2.f)J.cj(s,A.i(A.e("Existing photos cannot be edited here and will be kept.","\u0e44\u0e21\u0e48\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e41\u0e01\u0e49\u0e23\u0e39\u0e1b\u0e40\u0e14\u0e34\u0e21\u0e43\u0e19\u0e41\u0e2d\u0e1b\u0e44\u0e14\u0e49 \u0e23\u0e39\u0e1b\u0e40\u0e14\u0e34\u0e21\u0e08\u0e30\u0e22\u0e31\u0e07\u0e2d\u0e22\u0e39\u0e48","Foto sedia ada akan dikekalkan."),a3,a3,a3,a3,a3,a3,a3,a3,a3))
 else{i=a2.r
-h=A.i(A.e("Photos ("+A.t(i.$0())+"/4)","\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19 ("+A.t(i.$0())+"/4)","Foto kerja ("+A.t(i.$0())+"/4)"),a3,a3,a3,a3,a3,a3,a3,a3,a3)
+h=A.i(A.e("Photos ("+A.t(i.$0())+"/20)","\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19 ("+A.t(i.$0())+"/20)","Foto kerja ("+A.t(i.$0())+"/20)"),a3,a3,a3,a3,a3,a3,a3,a3,a3)
 r=A.b([],b0)
 for(g=a2.w,f=g.length,e=a2.y,d=a2.x,c=d!=null,b=t.N,a=0;a<g.length;g.length===f||(0,A.E)(g),++a){q=g[a]
 a0=A.bwH(A.bN(J.y(q,"url")))
@@ -79585,10 +79585,10 @@ J.cj(p,new A.o3(0,a3,0,0,a3,a3,A.a_(a3,A.i(a0,a3,1,B.ac,a3,a3,B.bgG,B.aQ,a3,a3),
 J.cj(r,new A.cH(B.bu,a3,B.b9,B.a0,p,a3))}for(o=0,p=a2.z;o<p.length;++o){n=A.b([new A.ce(104,104,A.aw2(p[o].a,a3,B.iJ,a3,a3),a3)],b0)
 if(!a6.e){g=A.e(a4,"\u0e25\u0e1a\u0e23\u0e39\u0e1b",a5)
 J.cj(n,new A.o3(a3,0,0,a3,a3,a3,A.btn(B.Ds,new A.bcQ(a6,b3,p,o),g),a3))}J.cj(r,new A.cH(B.bu,a3,B.b9,B.a0,n,a3))}m=A.b([h,A.dJ(B.at,r,B.bL,a3,B.at,8,8)],b0)
-if(i.$0()<4&&!a6.e){r=A.tb(B.a9q,a3,a3,A.i(A.e("Camera","\u0e16\u0e48\u0e32\u0e22\u0e23\u0e39\u0e1b","Kamera"),a3,a3,a3,a3,a3,a3,a3,a3,a3),new A.bcR(a6,a8,i,b3,p),a3)
-n=!a6.e&&!a6.c&&i.$0()<4
+if(i.$0()<20&&!a6.e){r=A.tb(B.a9q,a3,a3,A.i(A.e("Camera","\u0e16\u0e48\u0e32\u0e22\u0e23\u0e39\u0e1b","Kamera"),a3,a3,a3,a3,a3,a3,a3,a3,a3),new A.bcR(a6,a8,i,b3,p),a3)
+n=!a6.e&&!a6.c&&i.$0()<20
 h=i.$0()
-J.cj(m,A.dJ(B.at,A.b([r,A.boc(A.tb(B.a93,a3,a3,A.i(A.e("Choose photo","\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e23\u0e39\u0e1b","Pilih foto"),a3,a3,a3,a3,a3,a3,a3,a3,a3),new A.bcS(a6,a8,i,b3,p),a3),n,4-h,!1,new A.bcT(a8),new A.bcU(a6,a8,i,b3,p))],b0),B.bL,a3,B.at,0,0))}J.kl(s,m)}s=A.e3(A.Z(s,B.a3,a3,B.r,B.a1,0,B.B),a3,B.a8,B.a5i,a3,a3,B.aA)
+J.cj(m,A.dJ(B.at,A.b([r,A.boc(A.tb(B.a93,a3,a3,A.i(A.e("Choose photo","\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e23\u0e39\u0e1b","Pilih foto"),a3,a3,a3,a3,a3,a3,a3,a3,a3),new A.bcS(a6,a8,i,b3,p),a3),n,20-h,!1,new A.bcT(a8),new A.bcU(a6,a8,i,b3,p))],b0),B.bL,a3,B.at,0,0))}J.kl(s,m)}s=A.e3(A.Z(s,B.a3,a3,B.r,B.a1,0,B.B),a3,B.a8,B.a5i,a3,a3,B.aA)
 l=A.b([],b0)
 r=a6.a
 if(r!=null)J.kl(l,A.b([A.i(r,B.bjo,a3,a3,a3,a3,A.B(a3,a3,A.T(b2).ax.fy,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,a3,B.aJ,a3,a3,!0,a3,a3,a3,a3,a3,a3,a3,a3),a3,a3,a3),B.am],b0))
@@ -79663,7 +79663,7 @@ k=m.b
 s=6
 return A.d(A.ap(k,!1).cw(A.d_(new A.bcF(),!1,null,t.t_)),$async$$0)
 case 6:l=b
-if(k.e!=null&&l!=null&&m.c.$0()<4)m.d.$1(new A.bcG(j,m.e,l))
+if(k.e!=null&&l!=null&&m.c.$0()<20)m.d.$1(new A.bcG(j,m.e,l))
 n.push(5)
 s=4
 break
@@ -79685,7 +79685,7 @@ this.a.a=null},
 $S:0}
 A.bcU.prototype={
 $1(a){var s=this
-if(s.b.e==null||a.length===0||s.c.$0()>=4)return
+if(s.b.e==null||a.length===0||s.c.$0()>=20)return
 s.d.$1(new A.bcD(s.a,s.e,a))},
 $S:334}
 A.bcD.prototype={
@@ -79711,7 +79711,7 @@ s=5
 break}s=8
 return A.d(l.Az(),$async$$0)
 case 8:k=a1
-if(m.b.e==null||J.b0(k)===0||m.c.$0()>=4){n=[1]
+if(m.b.e==null||J.b0(k)===0||m.c.$0()>=20){n=[1]
 s=5
 break}f=l.a
 e=f==null?null:B.m.U(f).toLowerCase()
@@ -81137,7 +81137,7 @@ if(r==null)return"--:--"
 return B.m.be(B.i.j(A.fy(r)),2,"0")+":"+B.m.be(B.i.j(A.hv(r)),2,"0")},
 BG(){var s=0,r=A.q(t.H),q,p=this,o,n
 var $async$BG=A.m(function(a,b){if(a===1)return A.n(b,r)
-for(;;)switch(s){case 0:if(p.z||p.r.length>=4){s=1
+for(;;)switch(s){case 0:if(p.z||p.r.length>=20){s=1
 break}A.ky()
 o=p.c
 o.toString
@@ -81154,9 +81154,9 @@ case 4:case 1:return A.o(q,r)}})
 return A.p($async$BG,r)},
 tz(){var s=0,r=A.q(t.H),q,p=2,o=[],n=this,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7
 var $async$tz=A.m(function(a8,a9){if(a8===1){o.push(a9)
-s=p}for(;;)switch(s){case 0:if(n.z||n.r.length>=4){s=1
+s=p}for(;;)switch(s){case 0:if(n.z||n.r.length>=20){s=1
 break}A.ky()
-m=4-n.r.length
+m=20-n.r.length
 l=null
 p=4
 k=new A.MI()
@@ -81231,7 +81231,7 @@ return A.p($async$tz,r)},
 BK(a){return this.atk(a)},
 atk(a){var s=0,r=A.q(t.H),q,p=this,o,n,m,l
 var $async$BK=A.m(function(b,c){if(b===1)return A.n(c,r)
-for(;;)A:switch(s){case 0:l=4-p.r.length
+for(;;)A:switch(s){case 0:l=20-p.r.length
 if(p.c==null||l<=0||J.fV(a)){s=1
 break}for(o=J.nk(a,l),n=o.$ti,o=new A.bL(o,o.gt(0),n.i("bL<aD.E>")),n=n.i("aD.E");o.q();){m=o.d
 if(m==null)m=n.a(m)
@@ -81300,7 +81300,7 @@ break}m=B.m.U(n.d.a.a)
 if(J.b0(m)<5){n.u(new A.beZ(n))
 s=1
 break}a=n.r
-if(a.length===0){A.Mq()
+if(a.length<4){A.Mq()
 n.u(new A.bf_(n))
 s=1
 break}a0=n.a.c.d
@@ -81560,30 +81560,32 @@ h.push(A.tb(B.jl,a2,a2,A.i(A.e("Check photos again","\u0e15\u0e23\u0e27\u0e08\u0
 i.push(A.i(A.e("Available check-in and check-out photos are included in this report.","\u0e23\u0e39\u0e1b\u0e40\u0e0a\u0e47\u0e01\u0e2d\u0e34\u0e19\u0e41\u0e25\u0e30\u0e40\u0e0a\u0e47\u0e01\u0e40\u0e2d\u0e32\u0e15\u0e4c\u0e17\u0e35\u0e48\u0e21\u0e35\u0e08\u0e30\u0e2a\u0e48\u0e07\u0e44\u0e1b\u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19","Foto daftar masuk dan keluar yang tersedia akan dihantar bersama laporan."),a2,a2,a2,a2,a2,A.B(a2,a2,A.c(g.a).dx,a2,a2,a2,a2,a2,a2,a2,a2,12,a2,a2,a2,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2))
 B.l.G(l,A.b([a1.yQ(A.Z(i,B.a3,a2,B.r,B.t,0,B.B),B.a7y,o),B.ak],q))
 o=""+s.length
-o=A.e("WORK PHOTOS * ("+o+"/4 \xb7 MIN 1)","\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19 * ("+o+"/4 \xb7 \u0e02\u0e31\u0e49\u0e19\u0e15\u0e48\u0e33 1 \u0e23\u0e39\u0e1b)","FOTO KERJA * ("+o+"/4 \xb7 MIN 1)")
+o=A.e("WORK PHOTOS * ("+o+"/20 \xb7 MIN 4)","\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19 * ("+o+"/20 \xb7 \u0e02\u0e31\u0e49\u0e19\u0e15\u0e48\u0e33 4 \u0e23\u0e39\u0e1b)","FOTO KERJA * ("+o+"/20 \xb7 MIN 4)")
 i=A.b([],q)
-if(s.length===0){h=g.a
+if(s.length<4){h=g.a
 f=A.c(h)
 e=A.J(12)
 h=A.aK(A.c(h).y.E(0.4),1)
-B.l.G(i,A.b([A.a_(a2,A.a3(A.b([A.ag(B.CL,A.c(g.a).y,a2,a2,a2,16),B.aU,A.af(A.i(A.e("Required: attach at least 1 photo before submitting.","\u0e1a\u0e31\u0e07\u0e04\u0e31\u0e1a\u0e41\u0e19\u0e1a\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 1 \u0e23\u0e39\u0e1b\u0e01\u0e48\u0e2d\u0e19\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19","Wajib: lampirkan sekurang-kurangnya 1 foto."),a2,a2,a2,a2,a2,A.B(a2,a2,A.c(g.a).Q,a2,a2,a2,a2,a2,a2,a2,a2,12,a2,a2,B.aJ,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2),1)],q),B.z,a2,B.r,B.t,0),B.x,a2,a2,new A.U(f.z,a2,h,e,a2,a2,B.I),a2,a2,B.bka,a2,B.nZ,a2,a2,a2),B.aO],q))}h=s.length
+d=A.ag(B.CL,A.c(g.a).y,a2,a2,a2,16)
+c=""+s.length
+B.l.G(i,A.b([A.a_(a2,A.a3(A.b([d,B.aU,A.af(A.i(A.e("Required: attach at least 4 photos before submitting ("+c+"/4).","\u0e1a\u0e31\u0e07\u0e04\u0e31\u0e1a\u0e41\u0e19\u0e1a\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 4 \u0e23\u0e39\u0e1b\u0e01\u0e48\u0e2d\u0e19\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19 ("+c+"/4)","Wajib: lampirkan sekurang-kurangnya 4 foto ("+c+"/4)."),a2,a2,a2,a2,a2,A.B(a2,a2,A.c(g.a).Q,a2,a2,a2,a2,a2,a2,a2,a2,12,a2,a2,B.aJ,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2),1)],q),B.z,a2,B.r,B.t,0),B.x,a2,a2,new A.U(f.z,a2,h,e,a2,a2,B.I),a2,a2,B.bka,a2,B.nZ,a2,a2,a2),B.aO],q))}h=s.length
 if(h!==0)B.l.G(i,A.b([A.bM(A.ay5(new A.bfi(a1,a7),h,a2,a2,B.bM,new A.bfj()),92,a2),B.aO],q))
-h=a1.z||s.length>=4?a2:a1.gasP()
+h=a1.z||s.length>=20?a2:a1.gasP()
 f=g.a
 e=A.c(f)
 f=A.c(f).e.E(0.7)
 f=A.fK(a2,a2,A.c(g.a).e.E(0.08),a2,a2,a2,a2,a2,a2,e.d,a2,a2,B.uw,a2,new A.aY(A.J(16),B.P),new A.aG(f,1,B.W,-1),a2,a2,a2,a2)
 e=A.ag(B.CL,A.c(g.a).d,a2,a2,a2,18)
-h=A.af(A.hO(e,B.bjW,A.i(s.length>=4?A.e("Max 4","\u0e04\u0e23\u0e1a 4 \u0e23\u0e39\u0e1b","Maks 4"):A.e("Take Photo","\u0e16\u0e48\u0e32\u0e22\u0e23\u0e39\u0e1b","Ambil Foto"),a2,1,B.ac,a2,a2,B.ce,a2,a2,a2),h,f),1)
+h=A.af(A.hO(e,B.bjW,A.i(s.length>=20?A.e("Max 20","\u0e04\u0e23\u0e1a 20 \u0e23\u0e39\u0e1b","Maks 20"):A.e("Take Photo","\u0e16\u0e48\u0e32\u0e22\u0e23\u0e39\u0e1b","Ambil Foto"),a2,1,B.ac,a2,a2,B.ce,a2,a2,a2),h,f),1)
 f=!a1.z
-e=f&&s.length<4
+e=f&&s.length<20
 s=s.length
-f=!f||s>=4?a2:a1.gaOH()
+f=!f||s>=20?a2:a1.gaOH()
 d=g.a
 c=A.c(d)
 a0=A.c(d)
 a0=A.fK(a2,a2,A.c(d).c,a2,a2,a2,a2,a2,a2,c.d,a2,a2,B.uw,a2,new A.aY(A.J(16),B.P),new A.aG(a0.db,1,B.W,-1),a2,a2,a2,a2)
-i.push(A.a3(A.b([h,B.aU,A.af(A.boc(A.hO(A.ag(B.os,A.c(g.a).d,a2,a2,a2,18),B.bjz,A.i(A.e("From Device","\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07","Dari Peranti"),a2,1,B.ac,a2,a2,B.ce,a2,a2,a2),f,a0),e,4-s,!0,new A.bfk(a1),a1.gatj()),1)],q),B.z,a2,B.r,B.t,0))
+i.push(A.a3(A.b([h,B.aU,A.af(A.boc(A.hO(A.ag(B.os,A.c(g.a).d,a2,a2,a2,18),B.bjz,A.i(A.e("From Device","\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07","Dari Peranti"),a2,1,B.ac,a2,a2,B.ce,a2,a2,a2),f,a0),e,20-s,!0,new A.bfk(a1),a1.gatj()),1)],q),B.z,a2,B.r,B.t,0))
 l.push(a1.yQ(A.Z(i,B.a3,a2,B.r,B.t,0,B.B),B.os,o))
 l.push(B.ak)
 o=A.e("PROBLEMS / ISSUES ENCOUNTERED","\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e17\u0e35\u0e48\u0e1e\u0e1a\u0e23\u0e30\u0e2b\u0e27\u0e48\u0e32\u0e07\u0e17\u0e33\u0e07\u0e32\u0e19","MASALAH / ISU YANG DIHADAPI")
@@ -81712,7 +81714,7 @@ $0(){this.a.cy=A.e(u.bm,u.b,u.W)},
 $S:0}
 A.beo.prototype={
 $0(){var s=this.a,r=s.r
-if(r.length<4)r.push(this.b)
+if(r.length<20)r.push(this.b)
 s.cy=null},
 $S:0}
 A.beE.prototype={
@@ -81781,7 +81783,7 @@ A.beZ.prototype={
 $0(){this.a.cy=A.e("Please describe the work completed (at least 5 characters).","\u0e01\u0e23\u0e38\u0e13\u0e32\u0e01\u0e23\u0e2d\u0e01\u0e23\u0e32\u0e22\u0e25\u0e30\u0e40\u0e2d\u0e35\u0e22\u0e14\u0e07\u0e32\u0e19\u0e17\u0e35\u0e48\u0e17\u0e33\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 5 \u0e15\u0e31\u0e27\u0e2d\u0e31\u0e01\u0e29\u0e23","Sila nyatakan kerja yang dilakukan (sekurang-kurangnya 5 aksara).")},
 $S:0}
 A.bf_.prototype={
-$0(){this.a.cy=A.e("Please attach at least 1 work photo before submitting.","\u0e01\u0e23\u0e38\u0e13\u0e32\u0e41\u0e19\u0e1a\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 1 \u0e23\u0e39\u0e1b\u0e01\u0e48\u0e2d\u0e19\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19","Sila lampirkan sekurang-kurangnya 1 foto kerja sebelum menghantar.")},
+$0(){this.a.cy=A.e("Please attach at least 4 work photos before submitting.","\u0e01\u0e23\u0e38\u0e13\u0e32\u0e41\u0e19\u0e1a\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 4 \u0e23\u0e39\u0e1b\u0e01\u0e48\u0e2d\u0e19\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19","Sila lampirkan sekurang-kurangnya 4 foto kerja sebelum menghantar.")},
 $S:0}
 A.bf0.prototype={
 $1(a){return a.a[0]===this.a.y},
@@ -81791,7 +81793,7 @@ $0(){return B.l.ga5(B.q9)},
 $S:443}
 A.bf4.prototype={
 $1(a){var s,r,q,p,o=null,n=$.D(),m=A.c(n.a),l=A.J(24),k=A.i(A.e("Submit Work Report?","\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19?","Hantar Laporan Kerja?"),o,o,o,o,o,A.B(o,o,A.c(n.a).d,o,o,o,o,o,o,o,o,18,o,o,B.S,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),j=A.i(this.b+" \xb7 "+this.c,o,o,o,o,o,A.B(o,o,A.c(n.a).d,o,o,o,o,o,o,o,o,14,o,o,B.N,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),i=this.a,h=""+i.r.length,g=t.p
-h=A.b([j,B.bC,A.i(A.e("Work photos: "+h+"/4","\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19: "+h+"/4 \u0e23\u0e39\u0e1b","Foto kerja: "+h+"/4"),o,o,o,o,o,A.B(o,o,A.c(n.a).dx,o,o,o,o,o,o,o,o,13,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],g)
+h=A.b([j,B.bC,A.i(A.e("Work photos: "+h+"/20","\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e17\u0e33\u0e07\u0e32\u0e19: "+h+"/20 \u0e23\u0e39\u0e1b","Foto kerja: "+h+"/20"),o,o,o,o,o,A.B(o,o,A.c(n.a).dx,o,o,o,o,o,o,o,o,13,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],g)
 i.a.toString
 j=i.ax!=null
 s=j?1:0
